@@ -1,0 +1,18 @@
+.class{
+    display: flex;
+    padding: 20xd;
+    width: 220px;
+    height: 550px;
+    padding: auto;
+
+}
+.boy{
+    display:flex;
+    width: 450px;
+    height: 450px;
+}
+.boy{
+    width: 100%;
+    flex-direction: column;
+    margin: 30px 30px 30px 30px;
+}
